@@ -26,3 +26,11 @@ model Cake {
   fajta CakeType
   lactoseFree Boolean @default(false)
 }
+model IceCream{
+
+  id Int @id @default(autoincrement())
+  marka String
+  iz String
+  szarmazasiHely String
+  suly Int
+}
